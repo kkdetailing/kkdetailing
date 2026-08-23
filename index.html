@@ -906,105 +906,6 @@
       transform: translateY(0);
     }
 
-    /* ── HOLIDAY BANNER ── */
-    #holiday-banner {
-      position: fixed;
-      top: 0; left: 0; right: 0;
-      z-index: 200;
-      background: linear-gradient(90deg, #1a0a4a, #2d0f8a, #1a0a4a);
-      border-bottom: 1px solid rgba(78,33,255,0.6);
-      padding: 1rem 5vw;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 1rem;
-      animation: slideDown 0.5s ease;
-    }
-
-    @keyframes slideDown {
-      from { transform: translateY(-100%); opacity: 0; }
-      to   { transform: translateY(0);    opacity: 1; }
-    }
-
-    #holiday-banner.hidden {
-      display: none;
-    }
-
-    .banner-content {
-      display: flex;
-      align-items: center;
-      gap: 0.8rem;
-      flex-wrap: wrap;
-    }
-
-    .banner-icon { font-size: 1.4rem; flex-shrink: 0; }
-
-    .banner-text {
-      font-family: 'DM Sans', sans-serif;
-      font-size: 1rem;
-      font-weight: 500;
-      color: #e8e0ff;
-      line-height: 1.4;
-    }
-
-    .banner-text strong { color: #fff; font-weight: 700; }
-
-    .banner-links {
-      display: flex;
-      gap: 0.6rem;
-      flex-wrap: wrap;
-      flex-shrink: 0;
-    }
-
-    .banner-btn {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.4rem;
-      padding: 0.5rem 1.1rem;
-      border-radius: 100px;
-      font-family: 'DM Sans', sans-serif;
-      font-size: 0.88rem;
-      font-weight: 600;
-      text-decoration: none;
-      transition: opacity 0.2s;
-      white-space: nowrap;
-    }
-    .banner-btn:hover { opacity: 0.85; }
-
-    .banner-btn-fb {
-      background: #1877F2;
-      color: #fff;
-    }
-
-    .banner-btn-ig {
-      background: linear-gradient(135deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888);
-      color: #fff;
-    }
-
-    .banner-close {
-      background: none;
-      border: none;
-      color: rgba(255,255,255,0.5);
-      font-size: 1.2rem;
-      cursor: pointer;
-      padding: 0.2rem 0.4rem;
-      flex-shrink: 0;
-      line-height: 1;
-      transition: color 0.2s;
-    }
-    .banner-close:hover { color: #fff; }
-
-    /* Push nav down when banner is visible */
-    body.banner-visible nav {
-      top: 58px;
-    }
-
-    @media (max-width: 640px) {
-      .banner-text { font-size: 0.78rem; }
-      .banner-btn  { font-size: 0.72rem; padding: 0.3rem 0.7rem; }
-      body.banner-visible nav { top: auto; }
-    }
-
     /* ── RESPONSIVE ── */
     @media (max-width: 640px) {
       .nav-links { display: none; }
@@ -1024,27 +925,6 @@
 
 </head>
 <body>
-
-  <!-- HOLIDAY BANNER -->
-  <div id="holiday-banner">
-    <div class="banner-content">
-      <span class="banner-icon">🏖️</span>
-      <span class="banner-text">
-        <strong>We're on holiday Aug 12–24.</strong> Back on the 25th — message us now to book your spot!
-      </span>
-    </div>
-    <div class="banner-links">
-      <a href="https://m.me/kkdetailinghamilton" target="_blank" rel="noopener" class="banner-btn banner-btn-fb"
-         onclick="gtag('event', 'conversion', {'send_to': 'AW-17943193729/lc3nCLuOxL0cEIHR_etC'})">
-        💬 Facebook
-      </a>
-      <a href="https://ig.me/m/kkdetailinghamilton" target="_blank" rel="noopener" class="banner-btn banner-btn-ig"
-         onclick="gtag('event', 'conversion', {'send_to': 'AW-17943193729/lc3nCLuOxL0cEIHR_etC'})">
-        📸 Instagram
-      </a>
-    </div>
-    <button class="banner-close" onclick="closeBanner()" aria-label="Close">✕</button>
-  </div>
 
   <!-- NAV -->
   <nav>
@@ -1719,7 +1599,7 @@
     <div class="footer-bottom">
       <span>© 2026 KK Mobile Car Wash &amp; Interior Detailing. All rights reserved.</span>
       <span style="display:flex; gap:1.2rem; align-items:center;">
-        <span style="color:#3a3a3a; font-family:'DM Mono',monospace; font-size:0.68rem; letter-spacing:0.1em;">v2.9</span>
+        <span style="color:#3a3a3a; font-family:'DM Mono',monospace; font-size:0.68rem; letter-spacing:0.1em;">v3.0</span>
         <span>Built for Hamilton, NZ 🇳🇿</span>
       </span>
     </div>
@@ -1743,20 +1623,6 @@
       entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); obs.unobserve(e.target); } });
     }, { threshold: 0.12 });
     revealEls.forEach(el => obs.observe(el));
-
-    // Holiday banner
-    (function() {
-      const banner = document.getElementById('holiday-banner');
-      if (banner) document.body.classList.add('banner-visible');
-    })();
-
-    function closeBanner() {
-      const banner = document.getElementById('holiday-banner');
-      if (banner) {
-        banner.classList.add('hidden');
-        document.body.classList.remove('banner-visible');
-      }
-    }
 
     // Show More Reviews toggle
     const showMoreBtn = document.getElementById('showMoreBtn');
