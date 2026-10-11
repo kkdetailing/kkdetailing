@@ -509,6 +509,45 @@
       text-align: center;
     }
 
+    .pkg-vehicle-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 1rem;
+      margin-bottom: 1.2rem;
+      font-family: 'DM Sans', sans-serif;
+    }
+    .pkg-vehicle-table tr {
+      background: var(--dark);
+      border-radius: 8px;
+      margin-bottom: 0.4rem;
+    }
+    .pkg-vehicle-table tr:first-child td {
+      padding-top: 0.7rem;
+    }
+    .pkg-vehicle-table td {
+      padding: 0.6rem 0.9rem;
+      font-size: 0.88rem;
+      border-bottom: 1px solid var(--border);
+    }
+    .pkg-vehicle-table tr:last-child td {
+      border-bottom: none;
+    }
+    .pkg-vehicle-table td:first-child {
+      color: #c0c0b8;
+      font-weight: 500;
+      border-radius: 8px 0 0 8px;
+    }
+    .pkg-vehicle-table td:last-child {
+      text-align: right;
+      font-weight: 800;
+      font-size: 1.35rem;
+      color: var(--gold);
+      font-family: 'DM Sans', sans-serif;
+      letter-spacing: -0.01em;
+      white-space: nowrap;
+      border-radius: 0 8px 8px 0;
+    }
+
     .pkg-surcharge {
       font-size: 0.8rem;
       font-weight: 500;
@@ -941,7 +980,7 @@
   <section id="hero">
     <div class="hero-bg"></div>
     <div style="position:relative; z-index:1;">
-      <div class="hero-badge">📍 Mobile Service · Hamilton, NZ</div>
+      <div class="hero-badge">📍 Hamilton &amp; Surrounding Areas, NZ</div>
       <h1>KK Mobile Car Wash<br>&amp; <span class="gold">Interior Detailing</span></h1>
       <p class="hero-sub">Professional mobile car wash, interior detailing, car grooming and steam cleaning. We come to your home or office across Hamilton, NZ.</p>
       <div class="hero-actions">
@@ -972,7 +1011,7 @@
   <section id="packages">
     <div class="section-tag">// Pricing</div>
     <h2>Choose Your Package</h2>
-    <p class="section-intro">Small car pricing shown below (Hatchback/Sedan). See vehicle size surcharges at the bottom.</p>
+    <p class="section-intro">All prices vary by vehicle size. Hamilton &amp; Surrounding Areas. Fully Insured · Public Liability.</p>
 
     <div class="packages-two-col reveal">
 
@@ -984,16 +1023,20 @@
         <div class="pkg-card">
           <div class="pkg-tier">Interior · Level 1</div>
           <div class="pkg-name">Quick Interior</div>
-          <div class="pkg-price"><span>$</span>59</div>
           <hr class="pkg-divider" />
           <ul class="pkg-features">
-            <li>Interior Vacuum</li>
-            <li>Dashboard &amp; Console Dusting / Wiping</li>
+            <li>Quick Interior Vacuum</li>
+            <li>Dashboard &amp; Console Cleaning</li>
             <li>Interior Window Cleaning</li>
-            <li>Door Panel Wipe</li>
+            <li>Door Panel Cleaning</li>
             <li>Steering Wheel Cleaning</li>
+            <li>Interior UV Protection / Shining</li>
           </ul>
-          <div class="pkg-surcharge">SUV / Wagon / UTE +$15 &nbsp;·&nbsp; 7 Seater +$30</div>
+          <table class="pkg-vehicle-table">
+            <tr><td>Hatchback / Sedan</td><td>$75</td></tr>
+            <tr><td>SUV / UTE / Wagon</td><td>$90</td></tr>
+            <tr><td>7 Seater SUV / MPV</td><td>$100</td></tr>
+          </table>
           <a href="#booking" class="btn-ghost" style="display:block; text-align:center; width:100%;">Book Now</a>
         </div>
 
@@ -1001,15 +1044,23 @@
         <div class="pkg-card">
           <div class="pkg-tier">Interior · Level 2</div>
           <div class="pkg-name">Essential Interior</div>
-          <div class="pkg-price"><span>$</span>75</div>
           <hr class="pkg-divider" />
           <ul class="pkg-features">
-            <li>Includes All Quick Interior Services</li>
-            <li>Detailed Vacuuming (Vents, Pockets, Crevices)</li>
+            <li>Detailed Vacuuming (Under Floor Mats, Vents, Pockets, Crevices)</li>
+            <li>Dashboard &amp; Console Cleaning</li>
+            <li>Cupholder Sanitising</li>
+            <li>Interior Window Cleaning</li>
+            <li>Door Panel Cleaning</li>
+            <li>Steering Wheel Cleaning</li>
             <li>Interior UV Protection / Shining</li>
             <li>Kick Plate Cleaning</li>
+            <li>Fragrance Finish</li>
           </ul>
-          <div class="pkg-surcharge">SUV / Wagon / UTE +$15 &nbsp;·&nbsp; 7 Seater +$30</div>
+          <table class="pkg-vehicle-table">
+            <tr><td>Hatchback / Sedan</td><td>$100</td></tr>
+            <tr><td>SUV / UTE / Wagon</td><td>$120</td></tr>
+            <tr><td>7 Seater SUV / MPV</td><td>$140</td></tr>
+          </table>
           <a href="#booking" class="btn-ghost" style="display:block; text-align:center; width:100%;">Book Now</a>
         </div>
 
@@ -1018,16 +1069,27 @@
           <div class="pkg-badge">Most Thorough</div>
           <div class="pkg-tier">Interior · Level 3</div>
           <div class="pkg-name">Complete Interior</div>
-          <div class="pkg-price"><span>$</span>120</div>
           <hr class="pkg-divider" />
           <ul class="pkg-features">
-            <li>Includes All Essential Interior Services</li>
+            <li>Detailed Vacuuming (Under Floor Mats, Vents, Pockets, Crevices)</li>
             <li>Full Seat Shampooing</li>
             <li>Stain Extraction</li>
             <li>Leather Care &amp; Conditioning</li>
             <li>Steam Sanitisation</li>
+            <li>Dashboard &amp; Console Cleaning</li>
+            <li>Cupholder Sanitising</li>
+            <li>Interior Window Cleaning</li>
+            <li>Door Panel Cleaning</li>
+            <li>Steering Wheel Cleaning</li>
+            <li>Interior UV Protection / Shining</li>
+            <li>Kick Plate Cleaning</li>
+            <li>Fragrance Finish</li>
           </ul>
-          <div class="pkg-surcharge">SUV / Wagon / UTE +$15 &nbsp;·&nbsp; 7 Seater +$30</div>
+          <table class="pkg-vehicle-table">
+            <tr><td>Hatchback / Sedan</td><td>$180</td></tr>
+            <tr><td>SUV / UTE / Wagon</td><td>$200</td></tr>
+            <tr><td>7 Seater SUV / MPV</td><td>$220</td></tr>
+          </table>
           <a href="#booking" class="btn-primary" style="display:block; text-align:center; width:100%;">Book Now</a>
         </div>
       </div>
@@ -1040,7 +1102,6 @@
         <div class="pkg-card">
           <div class="pkg-tier">Exterior · Level 1</div>
           <div class="pkg-name">Quick Exterior</div>
-          <div class="pkg-price"><span>$</span>59</div>
           <hr class="pkg-divider" />
           <ul class="pkg-features">
             <li>Foam Pre-Soak</li>
@@ -1048,8 +1109,12 @@
             <li>Two-Bucket Method Washing</li>
             <li>Quick Towel Dry</li>
             <li>Tyre Shine Dressing</li>
+            <li>Detailed Exterior Plastic &amp; Trim Dressing</li>
           </ul>
-          <div class="pkg-surcharge">SUV / Wagon / UTE +$15</div>
+          <table class="pkg-vehicle-table">
+            <tr><td>Hatchback / Sedan</td><td>$75</td></tr>
+            <tr><td>SUV / UTE / Wagon / MPV</td><td>$90</td></tr>
+          </table>
           <a href="#booking" class="btn-ghost" style="display:block; text-align:center; width:100%;">Book Now</a>
         </div>
 
@@ -1057,16 +1122,22 @@
         <div class="pkg-card">
           <div class="pkg-tier">Exterior · Level 2</div>
           <div class="pkg-name">Essential Exterior</div>
-          <div class="pkg-price"><span>$</span>75</div>
           <hr class="pkg-divider" />
           <ul class="pkg-features">
-            <li>Includes All Quick Exterior Services</li>
+            <li>Foam Pre-Soak</li>
             <li>Wheel &amp; Brake Dust Cleaning</li>
+            <li>Hand Wash</li>
+            <li>Two-Bucket Method Washing</li>
             <li>Spray Wax Application</li>
             <li>Bug &amp; Tar Spot Removal</li>
-            <li>Detailed Exterior Window Clean</li>
+            <li>Towel Dry</li>
+            <li>Tyre Shine Dressing</li>
+            <li>Detailed Exterior Plastic &amp; Trim Dressing</li>
           </ul>
-          <div class="pkg-surcharge">SUV / Wagon / UTE +$15</div>
+          <table class="pkg-vehicle-table">
+            <tr><td>Hatchback / Sedan</td><td>$100</td></tr>
+            <tr><td>SUV / UTE / Wagon / MPV</td><td>$115</td></tr>
+          </table>
           <a href="#booking" class="btn-ghost" style="display:block; text-align:center; width:100%;">Book Now</a>
         </div>
 
@@ -1075,14 +1146,24 @@
           <div class="pkg-badge">Most Thorough</div>
           <div class="pkg-tier">Exterior · Level 3</div>
           <div class="pkg-name">Complete Exterior</div>
-          <div class="pkg-price"><span>$</span>99</div>
           <hr class="pkg-divider" />
           <ul class="pkg-features">
-            <li>Includes All Essential Exterior Services</li>
+            <li>Koch Chemie Active Foam Pre-Wash</li>
+            <li>Wheel &amp; Brake Dust Cleaning</li>
+            <li>Hand Wash</li>
+            <li>Two-Bucket Method Washing</li>
+            <li>Spray Wax Application</li>
+            <li>Bug &amp; Tar Spot Removal</li>
             <li>Exterior Clay Bar Sponge</li>
+            <li>Towel Dry</li>
+            <li>Tyre Shine Dressing</li>
+            <li>Detailed Exterior Window Clean</li>
             <li>Detailed Exterior Plastic &amp; Trim Dressing</li>
           </ul>
-          <div class="pkg-surcharge">SUV / Wagon / UTE +$15</div>
+          <table class="pkg-vehicle-table">
+            <tr><td>Hatchback / Sedan</td><td>$125</td></tr>
+            <tr><td>SUV / UTE / Wagon / MPV</td><td>$140</td></tr>
+          </table>
           <a href="#booking" class="btn-primary" style="display:block; text-align:center; width:100%;">Book Now</a>
         </div>
       </div>
@@ -1091,7 +1172,7 @@
 
     <!-- Disclaimer -->
     <div class="pkg-legal reveal">
-      A surcharge may apply if there is pet hair inside or if the vehicle is excessively dirty. The final price will always be confirmed with you before we start. Fully Insured · Public Liability.
+      A surcharge may apply if there is pet hair inside or if the vehicle is excessively dirty or heavily soiled/muddy. The final price will always be confirmed with you before we start. Fully Insured · Public Liability.
     </div>
   </section>
 
@@ -1138,6 +1219,32 @@
     </div>
 
     <div class="reviews-grid reveal" id="reviewsGrid">
+
+      <div class="review-card">
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">"Absolutely top tier service. Exceeded all expectations for my Ford Raptor which is spotless and gleaming. It smells divine too. Would totally recommend this lovely young man with his attention to detail, professionalism and hard work."</p>
+        <div class="review-author">
+          <div class="review-avatar">JB</div>
+          <div>
+            <div class="review-name">Jenny Buckley</div>
+            <div class="review-date">Oct 2026</div>
+          </div>
+        </div>
+        <div class="google-logo">🇬 Google Review</div>
+      </div>
+
+      <div class="review-card">
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">"Such a great experience with KK Detailing! Was able to get an appointment for my two cars quick. The result was an immaculate clean and detail of both interior and exterior. Very satisfied, would highly recommend!!"</p>
+        <div class="review-author">
+          <div class="review-avatar">PM</div>
+          <div>
+            <div class="review-name">Pearl Mary</div>
+            <div class="review-date">Oct 2026</div>
+          </div>
+        </div>
+        <div class="google-logo">🇬 Google Review</div>
+      </div>
 
       <div class="review-card">
         <div class="review-stars">★★★★★</div>
@@ -1685,7 +1792,7 @@
     <div class="footer-bottom">
       <span>© 2026 KK Mobile Car Wash &amp; Interior Detailing. All rights reserved.</span>
       <span style="display:flex; gap:1.2rem; align-items:center;">
-        <span style="color:#3a3a3a; font-family:'DM Mono',monospace; font-size:0.68rem; letter-spacing:0.1em;">v3.2</span>
+        <span style="color:#3a3a3a; font-family:'DM Mono',monospace; font-size:0.68rem; letter-spacing:0.1em;">v3.4</span>
         <span>Built for Hamilton, NZ 🇳🇿</span>
       </span>
     </div>
